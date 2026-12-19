@@ -87,4 +87,10 @@ profiles:
     more_info: >
       <p>Gilberto Fabbris <a href="https://orcid.org/0000-0001-8278-4985" title="ORCID"><i class="ai ai-orcid"></i></a><p>
       <p>PhD 2014, Washington University<p>
+  - align: left
+    image: Max_Rakitin.jpeg
+    content: people_max.md
+    more_info: >
+      <p>Max Rakitin <a href="https://orcid.org/0000-0003-3685-852X" title="ORCID"><i class="ai ai-orcid"></i></a><p>
+      <p>PhD 2012, South Ural State University<p>
 ---
